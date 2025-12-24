@@ -1,0 +1,9 @@
+[features]
+default = ["validation"]   # later
+validation = []
+formatting = []
+parsing = []
+encoding = []
+solana = ["validation"]
+ethereum = ["validation"]
+full = ["validation", "formatting", "parsing", "encoding", "solana", "ethereum"]
